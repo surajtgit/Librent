@@ -1,0 +1,122 @@
+/* Animated gradient background */
+@keyframes gradientShift {
+    0% { background: linear-gradient(120deg, #a8edea, #fed6e3); }
+    25% { background: linear-gradient(120deg, #fad0c4, #ffd1ff); }
+    50% { background: linear-gradient(120deg, #fbc2eb, #a6c1ee); }
+    75% { background: linear-gradient(120deg, #cfd9df, #e2ebf0); }
+    100% { background: linear-gradient(120deg, #a8edea, #fed6e3); }
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(120deg, #a8edea, #fed6e3);
+    animation: gradientShift 15s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+/* Floating images animation */
+@keyframes float {
+    0% { transform: translateY(0px) rotate(0deg); opacity: 0.9; }
+    50% { transform: translateY(-20px) rotate(10deg); opacity: 1; }
+    100% { transform: translateY(0px) rotate(0deg); opacity: 0.9; }
+}
+
+.float-img {
+    position: absolute;
+    width: 80px;
+    height: auto;
+    opacity: 0.8;
+    animation: float 6s ease-in-out infinite;
+    z-index: 0;
+}
+
+/* Form container styling */
+.container {
+    position: relative;
+    z-index: 2;
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+h2 {
+    color: #000;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.btn {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+}
+
+.btn:hover {
+    background-color: #0056b3;
+}
+
+.message {
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.message.success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.message.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.links {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.links a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.links a:hover {
+    text-decoration: underline;
+}
